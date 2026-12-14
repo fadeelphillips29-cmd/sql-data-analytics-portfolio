@@ -45,4 +45,6 @@
 | 2026-12-14 | Challenge 7 | Put SUM in WHERE (repeat of Lesson 4) | WHERE runs before grouping | Use HAVING after GROUP BY |
 | 2026-12-14 | Challenge 7 | Grouped by line_name only | product_name was selected but not grouped | Group by every non-aggregated column |
 | 2026-12-14 | Challenge 7 | Divided two integers before multiplying by 100.0 | Integer division drops decimals | Multiply by 100.0 first |
+| 2026-12-14 | Challenge 8 | Used o.salesperson_id | Took the column name from the output heading | Check orders columns in the Object Explorer |
+| 2026-12-14 | Challenge 8 | Used AVG for average order value | AVG averaged order lines | SUM divided by COUNT(DISTINCT order_id) |
 

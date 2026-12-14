@@ -77,3 +77,5 @@ Joined three tables to compare revenue and margin by category. Fixed my filter, 
 Used two LEFT JOINs to compare all customers with active customers by province. Learned that a WHERE filter can undo a LEFT JOIN. Recommended Gauteng for follow-up.
 ### 2026-12-14: Challenge 7 (Defect rates)
 Compared defect rates and downtime by line and product. Fixed an aggregate in WHERE, the GROUP BY and the division order. Chose the Line C 900 mm fan to investigate because it has the most defective units and downtime.
+### 2026-12-14: Challenge 8 (Sales rep scorecard)
+Built a scorecard with a self-join, two more joins and HAVING. Learned the difference between average line value and average order value. Megan leads on revenue and Naledi on average order value.

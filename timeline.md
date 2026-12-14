@@ -20,3 +20,4 @@
 | 2026-12-14 | Phase 1 | Challenge 5: Product category profitability | Complete | Text filters are case sensitive; check totals because a wrong filter gives no error |
 | 2026-12-14 | Phase 1 | Challenge 6: Province performance | Complete | With LEFT JOIN, filter the right-hand table in ON to keep unmatched rows |
 | 2026-12-14 | Phase 1 | Challenge 7: Defect rates by line and product | Complete | Filter aggregates in HAVING; multiply by 100.0 before dividing integers |
+| 2026-12-14 | Phase 1 | Challenge 8: Sales rep scorecard | Complete | Average order value is total revenue divided by distinct orders, not AVG of lines |
