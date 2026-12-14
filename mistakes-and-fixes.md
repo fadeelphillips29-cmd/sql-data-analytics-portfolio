@@ -35,3 +35,8 @@
 | 2026-11-20 | Lesson 6 | Wrote "employee" instead of "employees" in a JOIN | Table names must match exactly | Check the table list in the Explorer before writing a JOIN |
 | 2026-11-20 | Lesson 6 | Used '' (empty) instead of ' ' (space) when joining first and last name | Easy to miss two quotes with nothing between them | Read the output, not just the Messages tab |
 | 2026-11-20 | Lesson 6 | Swapped aliases (customers AS o, orders AS c), giving "column does not exist" | Alias used for the wrong table | Keep alias meaning consistent: c = customers, o = orders; the error hint names the likely fix |
+| 2026-12-14 | Challenge 5 | Used HAVING to filter order status | Confused row filters with group filters | Rows go in WHERE, before GROUP BY |
+| 2026-12-14 | Challenge 5 | Wrote 'cancelled', so cancelled orders stayed in the totals | Text is case sensitive (repeat of Lesson 3) | Match 'Cancelled' and compare the revenue total |
+| 2026-12-14 | Challenge 5 | Used COUNT(order_id) after joining items | It counts order lines, not orders | COUNT(DISTINCT o.order_id) |
+| 2026-12-14 | Challenge 5 | Sorted ASC when highest first was asked | Did not match the sort word | Highest = DESC |
+
