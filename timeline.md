@@ -18,3 +18,4 @@
 | 2026-11-20 | Phase 1 | Challenge 4: Salesperson revenue ranking | Complete | Count orders with COUNT(DISTINCT) after joining items; cross-check totals; exclude cancelled orders |
 | 2026-11-20 | Challenge 4 | (No error) The same long SUM expression appears twice | An alias cannot be reused in the same SELECT | Use a CTE to calculate once and reuse (Lesson 7) |
 | 2026-12-14 | Phase 1 | Challenge 5: Product category profitability | Complete | Text filters are case sensitive; check totals because a wrong filter gives no error |
+| 2026-12-14 | Phase 1 | Challenge 6: Province performance | Complete | With LEFT JOIN, filter the right-hand table in ON to keep unmatched rows |

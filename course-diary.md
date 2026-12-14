@@ -73,3 +73,5 @@ Joined orders with customer and salesperson names, found 9 customers who never o
 Got the three-table ranking right first time: Megan Fourie leads with 1.66M. Cross-checked the total, found cancelled orders hold about 486k of revenue, and learned that a very large order (1023) being "Shipped" does not prove it is correct.
 ### 2026-12-14: Challenge 5 (Category profitability)
 Joined three tables to compare revenue and margin by category. Fixed my filter, order count and sort direction after feedback. A query can run without errors and still include the wrong rows.
+### 2026-12-14: Challenge 6 (Province performance)
+Used two LEFT JOINs to compare all customers with active customers by province. Learned that a WHERE filter can undo a LEFT JOIN. Recommended Gauteng for follow-up.

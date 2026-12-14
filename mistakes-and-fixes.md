@@ -39,4 +39,7 @@
 | 2026-12-14 | Challenge 5 | Wrote 'cancelled', so cancelled orders stayed in the totals | Text is case sensitive (repeat of Lesson 3) | Match 'Cancelled' and compare the revenue total |
 | 2026-12-14 | Challenge 5 | Used COUNT(order_id) after joining items | It counts order lines, not orders | COUNT(DISTINCT o.order_id) |
 | 2026-12-14 | Challenge 5 | Sorted ASC when highest first was asked | Did not match the sort word | Highest = DESC |
+| 2026-12-14 | Challenge 6 | Filtered order status in WHERE after a LEFT JOIN | It removed customers with no orders | Put the condition in ON |
+| 2026-12-14 | Challenge 6 | Wrote 'cancelled' again | Did not check the stored value | Run SELECT DISTINCT status first |
+| 2026-12-14 | Challenge 6 | Said Gauteng had the lowest conversion rate | Compared counts, not rates | Limpopo is lowest (50%); calculate the rate before claiming it |
 
