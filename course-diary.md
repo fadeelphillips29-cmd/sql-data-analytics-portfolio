@@ -75,3 +75,5 @@ Got the three-table ranking right first time: Megan Fourie leads with 1.66M. Cro
 Joined three tables to compare revenue and margin by category. Fixed my filter, order count and sort direction after feedback. A query can run without errors and still include the wrong rows.
 ### 2026-12-14: Challenge 6 (Province performance)
 Used two LEFT JOINs to compare all customers with active customers by province. Learned that a WHERE filter can undo a LEFT JOIN. Recommended Gauteng for follow-up.
+### 2026-12-14: Challenge 7 (Defect rates)
+Compared defect rates and downtime by line and product. Fixed an aggregate in WHERE, the GROUP BY and the division order. Chose the Line C 900 mm fan to investigate because it has the most defective units and downtime.

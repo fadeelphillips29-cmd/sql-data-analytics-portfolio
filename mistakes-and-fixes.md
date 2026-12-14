@@ -42,4 +42,7 @@
 | 2026-12-14 | Challenge 6 | Filtered order status in WHERE after a LEFT JOIN | It removed customers with no orders | Put the condition in ON |
 | 2026-12-14 | Challenge 6 | Wrote 'cancelled' again | Did not check the stored value | Run SELECT DISTINCT status first |
 | 2026-12-14 | Challenge 6 | Said Gauteng had the lowest conversion rate | Compared counts, not rates | Limpopo is lowest (50%); calculate the rate before claiming it |
+| 2026-12-14 | Challenge 7 | Put SUM in WHERE (repeat of Lesson 4) | WHERE runs before grouping | Use HAVING after GROUP BY |
+| 2026-12-14 | Challenge 7 | Grouped by line_name only | product_name was selected but not grouped | Group by every non-aggregated column |
+| 2026-12-14 | Challenge 7 | Divided two integers before multiplying by 100.0 | Integer division drops decimals | Multiply by 100.0 first |
 
