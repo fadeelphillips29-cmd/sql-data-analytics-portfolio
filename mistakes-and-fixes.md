@@ -32,3 +32,6 @@
 | 2026-11-20 | Bridge B | Ran the whole editor, so CREATE TABLE failed ("already exists") and stopped the rest | F5 runs everything when nothing is highlighted | Highlight only the statement to run, and comment out statements that already worked |
 | 2026-11-20 | Bridge B | Ran lesson example lines (including a DROP) without checking what they did | Treated illustrations as exercises | Read each statement before running it; never run DROP or DELETE without a check |
 | 2026-11-20 | Challenge 3 | (No error) Improvement: late counts compare people unfairly | Counts ignore how many orders each person handled | Use a rate (late / total orders) once conditional counting or JOINs are available |
+| 2026-11-20 | Lesson 6 | Wrote "employee" instead of "employees" in a JOIN | Table names must match exactly | Check the table list in the Explorer before writing a JOIN |
+| 2026-11-20 | Lesson 6 | Used '' (empty) instead of ' ' (space) when joining first and last name | Easy to miss two quotes with nothing between them | Read the output, not just the Messages tab |
+| 2026-11-20 | Lesson 6 | Swapped aliases (customers AS o, orders AS c), giving "column does not exist" | Alias used for the wrong table | Keep alias meaning consistent: c = customers, o = orders; the error hint names the likely fix |
